@@ -1,0 +1,14 @@
+{
+  "nav.home": "Início",
+  "nav.about": "Sobre",
+  "nav.projects": "Projetos",
+  "nav.contact": "Contato",
+  "hero.title": "Engenheiro de Dados",
+  "hero.subtitle": "Transformando dados em decisões",
+  "about.title": "Sobre Mim",
+  "about.description": "Profissional com {years} anos de experiência em engenharia de dados.",
+  "footer.copyright": "© 2024 Todos os direitos reservados.",
+  "actions.submit": "Enviar",
+  "actions.cancel": "Cancelar",
+  "actions.save": "Salvar"
+}

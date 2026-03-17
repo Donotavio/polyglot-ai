@@ -1,0 +1,14 @@
+{
+  "nav.home": "Home",
+  "nav.about": "About",
+  "nav.projects": "Projects",
+  "nav.contact": "Contact",
+  "hero.title": "Data Engineer",
+  "hero.subtitle": "Turning data into decisions",
+  "about.title": "About Me",
+  "about.description": "Professional with {years} years of experience in data engineering.",
+  "footer.copyright": "© 2024 All rights reserved.",
+  "actions.submit": "Submit",
+  "actions.cancel": "Cancel",
+  "actions.save": "Save"
+}

@@ -1,0 +1,12 @@
+{
+  "baseLocale": "pt-BR",
+  "locales": ["en-US"],
+  "format": "chrome-messages",
+  "localesDir": "./_locales",
+  "filePattern": "{locale}/messages.json",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "temperature": 0.2,
+  "batchSize": 50,
+  "contextPrompt": "You translate UI strings for a Chrome browser extension."
+}

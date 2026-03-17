@@ -1,0 +1,41 @@
+{
+  "name": "polyglot-ai",
+  "version": "0.1.0",
+  "description": "AI-powered i18n translation engine for any project",
+  "type": "module",
+  "bin": {
+    "polyglot": "./bin/polyglot.js"
+  },
+  "main": "./src/index.js",
+  "scripts": {
+    "translate": "node src/index.js translate",
+    "sync": "node src/index.js sync",
+    "check": "node src/index.js check",
+    "test": "node --test tests/*.test.js",
+    "lint": "npx eslint src/"
+  },
+  "keywords": [
+    "i18n",
+    "translation",
+    "ai",
+    "openai",
+    "llm",
+    "localization",
+    "internationalization",
+    "cli",
+    "developer-tools"
+  ],
+  "author": "Otávio Ribeiro",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Donotavio/polyglot-ai.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Donotavio/polyglot-ai/issues"
+  },
+  "homepage": "https://github.com/Donotavio/polyglot-ai#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

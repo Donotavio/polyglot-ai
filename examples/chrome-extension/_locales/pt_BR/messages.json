@@ -1,0 +1,17 @@
+{
+  "appName": {
+    "message": "Minha Extensão"
+  },
+  "appDescription": {
+    "message": "Uma extensão útil para produtividade."
+  },
+  "buttonSave": {
+    "message": "Salvar"
+  },
+  "buttonCancel": {
+    "message": "Cancelar"
+  },
+  "greeting": {
+    "message": "Olá, {name}!"
+  }
+}

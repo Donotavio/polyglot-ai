@@ -1,0 +1,11 @@
+{
+  "appName": {
+    "message": "My Extension"
+  },
+  "appDescription": {
+    "message": "A useful extension for productivity."
+  },
+  "buttonSave": {
+    "message": "Save"
+  }
+}
